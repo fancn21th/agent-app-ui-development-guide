@@ -68,16 +68,21 @@ const MessageParts = ({
 };
 
 const ReasoningDemo = () => {
+  // 输入状态
   const [input, setInput] = useState("2, 6, 12, 20, 30, ? 下一个数字是多少？");
+  // 消息状态 *****
   const { messages, sendMessage, status } = useChat();
+  // 输入回调
   const handleSubmit = (message: { text: string; files: FileUIPart[] }) => {
     sendMessage({ text: message.text });
     setInput("");
   };
+  // 派生流状态
   const isStreaming = status === "streaming";
   return (
     <div className="max-w-4xl mx-auto p-6 relative size-full rounded-lg border h-150">
       <div className="flex flex-col h-full">
+        {/* 对话 */}
         <Conversation>
           <ConversationContent>
             {messages.map((message, index) => (
@@ -95,6 +100,7 @@ const ReasoningDemo = () => {
           </ConversationContent>
           <ConversationScrollButton />
         </Conversation>
+        {/* 提示词输入 */}
         <PromptInput
           onSubmit={handleSubmit}
           className="mt-4 w-full max-w-2xl mx-auto relative"
