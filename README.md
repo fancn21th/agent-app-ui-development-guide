@@ -7,3 +7,21 @@
 - `03-tool`：工具使用
 - `04-chain-of-thought`：链式思维
 - `05-human-in-the-loop`：人机交互
+
+## 开发指南: reasoning 深度思考
+
+### 模型
+
+`deepseek-reasoner`
+
+### 初始 UI 组件
+
+- [AI Elements](https://elements.ai-sdk.dev/)
+
+### Message Format
+
+TBD
+
+### 如何使用 Unnamed-UI 组件替换
+
+TBD
