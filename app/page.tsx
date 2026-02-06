@@ -23,6 +23,7 @@ import {
 import { useState } from "react";
 import { useChat } from "@ai-sdk/react";
 import type { UIMessage, FileUIPart } from "ai";
+
 const MessageParts = ({
   message,
   isLastMessage,
@@ -44,12 +45,14 @@ const MessageParts = ({
     isLastMessage && isStreaming && lastPart?.type === "reasoning";
   return (
     <>
+      {/* 渲染推理部分 */}
       {hasReasoning && (
         <Reasoning className="w-full" isStreaming={isReasoningStreaming}>
           <ReasoningTrigger />
           <ReasoningContent>{reasoningText}</ReasoningContent>
         </Reasoning>
       )}
+      {/* 渲染文本部分 */}
       {message.parts.map((part, i) => {
         if (part.type === "text") {
           return (
@@ -63,6 +66,7 @@ const MessageParts = ({
     </>
   );
 };
+
 const ReasoningDemo = () => {
   const [input, setInput] = useState("2, 6, 12, 20, 30, ? 下一个数字是多少？");
   const { messages, sendMessage, status } = useChat();
@@ -111,4 +115,5 @@ const ReasoningDemo = () => {
     </div>
   );
 };
+
 export default ReasoningDemo;
