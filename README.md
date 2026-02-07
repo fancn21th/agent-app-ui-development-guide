@@ -25,3 +25,21 @@ TBD
 ### 如何使用 Unnamed-UI 组件替换
 
 TBD
+
+## 开发指南: tool 工具调用
+
+### 模型
+
+`gpt-4o`
+
+### 初始 UI 组件
+
+- [AI Elements](https://elements.ai-sdk.dev/)
+
+### Message Format
+
+TBD
+
+### 如何使用 Unnamed-UI 组件替换
+
+TBD
