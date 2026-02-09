@@ -43,3 +43,29 @@ TBD
 ### 如何使用 Unnamed-UI 组件替换
 
 TBD
+
+### 如何使用 Unnamed-UI 组件替换
+
+TBD
+
+## 开发指南: human in the loop 人机交互
+
+### 基本原理
+
+[How it works](https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling#how-it-works)
+
+### 模型
+
+`gpt-4o`
+
+### 初始 UI 组件
+
+- [AI Elements](https://elements.ai-sdk.dev/)
+
+### Message Format
+
+TBD
+
+### 如何使用 Unnamed-UI 组件替换
+
+TBD
